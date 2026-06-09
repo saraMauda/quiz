@@ -17,8 +17,7 @@
 ## דרישות מערכת
 
 * Python 3.9 ומעלה
-* מפתח API של Anthropic (Claude)
-
+* מפתח API של Anthropic (Claude) קרדיט חינמי של 5$
 ## התקנה
 
 התקנת התלויות:
